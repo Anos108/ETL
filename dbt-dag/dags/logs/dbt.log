@@ -1,0 +1,15 @@
+[0m13:36:24.214350 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020942ACB260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002094887B500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020948BF0980>]}
+
+
+============================== 13:36:24.217931 | a135fe0b-d775-4f8c-8de4-b0f85dd1cbd9 ==============================
+[0m13:36:24.217931 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:36:24.218939 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\lehas\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run -s fct_orders', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:36:24.219939 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\lehas\PycharmProjects\PythonProject1\dbt-dag\dags\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:36:24.220938 [debug] [MainThread]: Command `dbt run` failed at 13:36:24.220938 after 0.15 seconds
+[0m13:36:24.220938 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020948DE7EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020942ACB260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002094887B500>]}
+[0m13:36:24.221938 [debug] [MainThread]: Flushing usage events
+[0m13:36:25.608478 [debug] [MainThread]: An error was encountered while trying to flush usage events
